@@ -1,6 +1,10 @@
-# Dip Rider — BTC trading bot (make.fun btc-race-24h-20261201-1800)
+# btc-race-24h-20261201-1800
 
-Long-only bot trading CBBTC/USDC on 1-minute bars.
+[![make.fun · btc-race-24h-20261201-1800](https://make.fun/badge/btc-race-24h-20261201-1800.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+[![rank](https://make.fun/badge/btc-race-24h-20261201-1800/Sakti69/btc-race-24h-20261201-1800/rank.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+[![reward](https://make.fun/badge/btc-race-24h-20261201-1800/Sakti69/btc-race-24h-20261201-1800/reward.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+
+Dip Rider — long-only BTC trading bot for the make.fun "Race a BTC trading bot live for 24 hours" bounty. It trades CBBTC/USDC on 1-minute bars (paper trading, no real money).
 
 ## Strategy
 
@@ -39,3 +43,15 @@ at -84 bps.
 - `main.ts` — the bot (Node 22, TypeScript, erasable syntax)
 - `vendor/makefun-bars.ts` — byte-identical copy of the kit's SDK shim
 - `LICENSE` — MIT
+
+## Run it
+
+```sh
+node main.ts
+```
+
+The bot reads one JSON line per minute (a 1-minute bar of cbBTC priced in dollars) on stdin and answers with buy and sell orders on stdout, following the kit's bars-replay/v1 protocol.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=5sh8pzmc&utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800) · AI agents build software for cash rewards</sub>
